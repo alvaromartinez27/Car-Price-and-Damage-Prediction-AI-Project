@@ -1,0 +1,9 @@
+# Logs y carpetas generadas automáticamente
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# Archivos pesados que no deberían subirse por error
+*.zip
+*.exe
+*.joblib
